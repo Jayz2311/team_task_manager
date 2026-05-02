@@ -1,0 +1,153 @@
+:root {
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --text: #24292f;
+  --primary: #2d6cdf;
+  --accent: #28a745;
+  --danger: #d73a49;
+  --border: #dfe2e5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  padding: 1rem 1.5rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  width: min(1100px, 100% - 2rem);
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: #fff;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+}
+
+button.primary {
+  border: none;
+  background: var(--primary);
+  color: white;
+  padding: 0.85rem 1.1rem;
+  border-radius: 10px;
+}
+
+button.secondary {
+  border: 1px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  padding: 0.85rem 1.1rem;
+  border-radius: 10px;
+}
+
+button.danger {
+  background: var(--danger);
+  color: white;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.status-Todo {
+  background: #f0f4ff;
+  color: #2d6cdf;
+}
+.status-In\ Progress {
+  background: #fff4e5;
+  color: #d97706;
+}
+.status-Done {
+  background: #d1fae5;
+  color: #166534;
+}
+
+.status-overdue {
+  color: var(--danger);
+  font-weight: bold;
+}
+
+.nav-button {
+  margin-left: 0.5rem;
+}
+
+.toast {
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  background: #fcebea;
+  color: #611a15;
+}
